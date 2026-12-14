@@ -1,0 +1,297 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="src">
+      <UniqueIdentifier>{681f2119-9477-4402-8610-8534015f6176}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\Core">
+      <UniqueIdentifier>{264177c2-5561-454e-9860-297d022b7246}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\Cheat">
+      <UniqueIdentifier>{4a0e9640-f463-4f95-950c-e2586e30018d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\Cheat\Features">
+      <UniqueIdentifier>{66e43033-6f45-424d-8637-299317208953}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\Cheat\Features\LegitBot">
+      <UniqueIdentifier>{54f15a31-97f2-4357-897b-4020c6f50532}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\Cheat\Features\Visuals">
+      <UniqueIdentifier>{6d848651-7667-4279-880c-0322198083a2}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\Cheat\Features\Misc">
+      <UniqueIdentifier>{72382101-1f95-4674-8849-f9c323098528}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\Cheat\SDK">
+      <UniqueIdentifier>{361e605d-2544-42f0-975a-69796071470b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\Cheat\Shellcode">
+      <UniqueIdentifier>{26829158-9568-4504-811c-687498c39382}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\Framework">
+      <UniqueIdentifier>{77d7301c-6028-406c-829d-6499996d9972}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\Framework\Render">
+      <UniqueIdentifier>{65727768-485a-4648-8422-9594539659f8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\Framework\Security">
+      <UniqueIdentifier>{c857700e-940f-48d6-a070-077038e93895}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\Framework\Math">
+      <UniqueIdentifier>{171f6498-8991-4993-86f3-181057c09f3e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\Framework\Utilities">
+      <UniqueIdentifier>{8972e361-949d-4352-841f-825000c2834c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="external">
+      <UniqueIdentifier>{63080766-3843-4f96-9304-45366436449d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="external\Dependencies">
+      <UniqueIdentifier>{d779099b-4433-4024-8178-005934176378}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="external\Dependencies\Auth">
+      <UniqueIdentifier>{34857850-9366-4f46-869d-21e10228394e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="external\Dependencies\ImGui">
+      <UniqueIdentifier>{a989d29e-4a69-428a-8149-14a8449c9f91}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="src\Core\pch.cpp">
+      <Filter>src\Core</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Cheat\Cheat.cpp">
+      <Filter>src\Cheat</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Cheat\Config\ConfigSystem.cpp">
+      <Filter>src\Cheat</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Cheat\Features\LegitBot\AimBot.cpp">
+      <Filter>src\Cheat\Features\LegitBot</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Cheat\Features\LegitBot\MagicBullet.cpp">
+      <Filter>src\Cheat\Features\LegitBot</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Cheat\Features\LegitBot\SilentAim.cpp">
+      <Filter>src\Cheat\Features\LegitBot</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Cheat\Features\LegitBot\TriggerBot.cpp">
+      <Filter>src\Cheat\Features\LegitBot</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Cheat\Features\Misc\Exploits.cpp">
+      <Filter>src\Cheat\Features\Misc</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Cheat\Features\Visuals\PlayerESP.cpp">
+      <Filter>src\Cheat\Features\Visuals</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Cheat\Features\Visuals\VehicleESP.cpp">
+      <Filter>src\Cheat\Features\Visuals</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Cheat\SDK\Fivem.cpp">
+      <Filter>src\Cheat\SDK</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Cheat\SDK\Offsets.cpp">
+      <Filter>src\Cheat\SDK</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Cheat\Shellcode\Shellcode.cpp">
+      <Filter>src\Cheat\Shellcode</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Core\TwoMenuExternal.cpp">
+      <Filter>src\Core</Filter>
+    </ClCompile>
+<ClCompile Include="external\Dependencies\ImGui\imgui.cpp">
+      <Filter>external\Dependencies\ImGui</Filter>
+    </ClCompile>
+    <ClCompile Include="external\Dependencies\ImGui\imgui_demo.cpp">
+      <Filter>external\Dependencies\ImGui</Filter>
+    </ClCompile>
+    <ClCompile Include="external\Dependencies\ImGui\imgui_draw.cpp">
+      <Filter>external\Dependencies\ImGui</Filter>
+    </ClCompile>
+    <ClCompile Include="external\Dependencies\ImGui\imgui_freetype.cpp">
+      <Filter>external\Dependencies\ImGui</Filter>
+    </ClCompile>
+    <ClCompile Include="external\Dependencies\ImGui\imgui_impl_dx11.cpp">
+      <Filter>external\Dependencies\ImGui</Filter>
+    </ClCompile>
+    <ClCompile Include="external\Dependencies\ImGui\imgui_impl_win32.cpp">
+      <Filter>external\Dependencies\ImGui</Filter>
+    </ClCompile>
+    <ClCompile Include="external\Dependencies\ImGui\imgui_tables.cpp">
+      <Filter>external\Dependencies\ImGui</Filter>
+    </ClCompile>
+    <ClCompile Include="external\Dependencies\ImGui\imgui_widgets.cpp">
+      <Filter>external\Dependencies\ImGui</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Framework\Localization.cpp">
+      <Filter>src\Framework</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Framework\Render\Assets.cpp">
+      <Filter>src\Framework\Render</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Framework\Render\Interface.cpp">
+      <Filter>src\Framework\Render</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Framework\Render\Overlay.cpp">
+      <Filter>src\Framework\Render</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Framework\Utilities\Memory.cpp">
+      <Filter>src\Framework\Utilities</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Framework\Utilities\Misc.cpp">
+      <Filter>src\Framework\Utilities</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Cheat\SDK\ClassesNetwork.hpp" />
+    <ClCompile Include="src\Cheat\Features\Visuals\Radar.cpp" />
+    <ClCompile Include="src\Cheat\Features\Visuals\PlayerInteractionWheel.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+<ClInclude Include="src\Cheat\Cheat.hpp">
+      <Filter>src\Cheat</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Cheat\Config\ConfigSystem.hpp">
+      <Filter>src\Cheat</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Cheat\Features\LegitBot\AimBot.hpp">
+      <Filter>src\Cheat\Features\LegitBot</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Cheat\Features\LegitBot\MagicBullet.hpp">
+      <Filter>src\Cheat\Features\LegitBot</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Cheat\Features\LegitBot\SilentAim.hpp">
+      <Filter>src\Cheat\Features\LegitBot</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Cheat\Features\LegitBot\TriggerBot.hpp">
+      <Filter>src\Cheat\Features\LegitBot</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Cheat\Features\Misc\Exploits.hpp">
+      <Filter>src\Cheat\Features\Misc</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Cheat\Features\Misc\GiveWeapon.hpp">
+      <Filter>src\Cheat\Features\Misc</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Cheat\Features\Misc\ResourceList.hpp">
+      <Filter>src\Cheat\Features\Misc</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Cheat\Features\Visuals\PlayerESP.hpp">
+      <Filter>src\Cheat\Features\Visuals</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Cheat\Features\Visuals\VehicleESP.hpp">
+      <Filter>src\Cheat\Features\Visuals</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Cheat\SDK\Classes.hpp">
+      <Filter>src\Cheat\SDK</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Cheat\SDK\Fivem.hpp">
+      <Filter>src\Cheat\SDK</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Cheat\SDK\GTADefines.hpp">
+      <Filter>src\Cheat\SDK</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Cheat\SDK\Offsets.hpp">
+      <Filter>src\Cheat\SDK</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Cheat\Config\Options.hpp">
+      <Filter>src\Cheat</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Cheat\Shellcode\Shellcode.hpp">
+      <Filter>src\Cheat\Shellcode</Filter>
+    </ClInclude>
+    <ClInclude Include="external\Dependencies\Auth\auth.hpp">
+      <Filter>external\Dependencies\Auth</Filter>
+    </ClInclude>
+    <ClInclude Include="external\Dependencies\ImGui\imconfig.h">
+      <Filter>external\Dependencies\ImGui</Filter>
+    </ClInclude>
+    <ClInclude Include="external\Dependencies\ImGui\imgui.h">
+      <Filter>external\Dependencies\ImGui</Filter>
+    </ClInclude>
+    <ClInclude Include="external\Dependencies\ImGui\imgui_freetype.h">
+      <Filter>external\Dependencies\ImGui</Filter>
+    </ClInclude>
+    <ClInclude Include="external\Dependencies\ImGui\imgui_impl_dx11.h">
+      <Filter>external\Dependencies\ImGui</Filter>
+    </ClInclude>
+    <ClInclude Include="external\Dependencies\ImGui\imgui_impl_win32.h">
+      <Filter>external\Dependencies\ImGui</Filter>
+    </ClInclude>
+    <ClInclude Include="external\Dependencies\ImGui\imgui_internal.h">
+      <Filter>external\Dependencies\ImGui</Filter>
+    </ClInclude>
+    <ClInclude Include="external\Dependencies\ImGui\imstb_rectpack.h">
+      <Filter>external\Dependencies\ImGui</Filter>
+    </ClInclude>
+    <ClInclude Include="external\Dependencies\ImGui\imstb_textedit.h">
+      <Filter>external\Dependencies\ImGui</Filter>
+    </ClInclude>
+    <ClInclude Include="external\Dependencies\ImGui\imstb_truetype.h">
+      <Filter>external\Dependencies\ImGui</Filter>
+    </ClInclude>
+    <ClInclude Include="external\Dependencies\Auth\Login.hpp">
+      <Filter>external\Dependencies\Auth</Filter>
+    </ClInclude>
+    <ClInclude Include="external\Dependencies\Auth\LoginUI.hpp">
+      <Filter>external\Dependencies\Auth</Filter>
+    </ClInclude>
+    <ClInclude Include="external\Dependencies\Auth\NlohmannJson.hpp">
+      <Filter>external\Dependencies\Auth</Filter>
+    </ClInclude>
+    <ClInclude Include="external\Dependencies\Auth\skStr.h">
+      <Filter>external\Dependencies\Auth</Filter>
+    </ClInclude>
+    <ClInclude Include="external\Dependencies\Auth\utils.hpp">
+      <Filter>external\Dependencies\Auth</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Framework\Framework.hpp">
+      <Filter>src\Framework</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Framework\Localization.hpp">
+      <Filter>src\Framework</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Framework\Math\Matrix4x4.hpp">
+      <Filter>src\Framework\Math</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Framework\Math\Vectors\Vector2D.hpp">
+      <Filter>src\Framework\Math</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Framework\Math\Vectors\Vector3D.hpp">
+      <Filter>src\Framework\Math</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Framework\Math\Vectors\Vector4D.hpp">
+      <Filter>src\Framework\Math</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Framework\Render\Assets.hpp">
+      <Filter>src\Framework\Render</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Framework\Render\Interface.hpp">
+      <Filter>src\Framework\Render</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Framework\Render\Overlay.hpp">
+      <Filter>src\Framework\Render</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Framework\Security\LazyImporter.hpp">
+      <Filter>src\Framework\Security</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Framework\Security\XorStr.hpp">
+      <Filter>src\Framework\Security</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Framework\Utilities\Memory.hpp">
+      <Filter>src\Framework\Utilities</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Framework\Utilities\Misc.hpp">
+      <Filter>src\Framework\Utilities</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Framework\Security\VMProtect\VMProtectSDK.h">
+      <Filter>src\Framework\Security</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Core\pch.hpp">
+      <Filter>src\Core</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Cheat\Features\Visuals\Radar.hpp" />
+    <ClInclude Include="src\Cheat\Features\Visuals\PlayerInteractionWheel.hpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <Library Include="external\Dependencies\Freetype\win64\freetype.lib" />
+    <Library Include="external\Dependencies\Libs\VMProtectSDK64.lib" />
+  </ItemGroup>
+</Project>

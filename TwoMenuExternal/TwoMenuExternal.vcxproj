@@ -1,0 +1,261 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Windows 11|x64">
+      <Configuration>Windows 11</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <VCProjectVersion>17.0</VCProjectVersion>
+    <Keyword>Win32Proj</Keyword>
+    <ProjectGuid>{12505b36-a5f2-4eea-9e07-15f9d142bfd9}</ProjectGuid>
+    <RootNamespace>TwoMenuExternal</RootNamespace>
+    <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
+    <ProjectName>TwoMenuExternal</ProjectName>
+    <TargetName>TwoMenuExternal</TargetName>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Windows 11|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="Shared">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Windows 11|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <IncludePath>$(ProjectDir)src;$(ProjectDir)external;$(ProjectDir)external\Dependencies\ImGui;$(ProjectDir)external\Dependencies\Freetype\Include;$(ProjectDir)external\Dependencies\DirectX\Include;$(IncludePath)</IncludePath>
+    <LibraryPath>$(ProjectDir)external\Dependencies\Libs;$(ProjectDir)external\Dependencies\Rebirthguard;$(ProjectDir)external\Dependencies\Freetype\win64;$(ProjectDir)external\Dependencies\DirectX\Lib;$(LibraryPath)</LibraryPath>
+    <OutDir>$(SolutionDir)build\Win10\</OutDir>
+    <IntDir>$(SolutionDir)build\Win10\Intermediate\</IntDir>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Windows 11|x64'">
+    <IncludePath>$(ProjectDir)src;$(ProjectDir)external;$(ProjectDir)external\Dependencies\ImGui;$(ProjectDir)external\Dependencies\Freetype\Include;$(ProjectDir)external\Dependencies\DirectX\Include;$(IncludePath)</IncludePath>
+    <LibraryPath>$(ProjectDir)external\Dependencies\Libs;$(ProjectDir)external\Dependencies\Rebirthguard;$(ProjectDir)external\Dependencies\Freetype\win64;$(ProjectDir)external\Dependencies\DirectX\Lib;$(LibraryPath)</LibraryPath>
+    <OutDir>$(SolutionDir)build\Win11\</OutDir>
+    <IntDir>$(SolutionDir)build\Win11\Intermediate\</IntDir>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <IncludePath>$(ProjectDir)src;$(ProjectDir)external;$(ProjectDir)external\Dependencies\ImGui;$(ProjectDir)external\Dependencies\Freetype\Include;$(ProjectDir)external\Dependencies\DirectX\Include;$(IncludePath)</IncludePath>
+    <LibraryPath>$(ProjectDir)external\Dependencies\Libs;$(ProjectDir)external\Dependencies\Rebirthguard;$(ProjectDir)external\Dependencies\Freetype\win64;$(ProjectDir)external\Dependencies\DirectX\Lib;$(LibraryPath)</LibraryPath>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <WarningLevel>TurnOffAllWarnings</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>_DEBUG;_WINDOWS;_CRT_SECURE_NO_WARNINGS;WIN32_LEAN_AND_MEAN;IMGUI_DEFINE_MATH_OPERATORS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <LanguageStandard>stdcpp17</LanguageStandard>
+      <DisableSpecificWarnings>4005;4244;4267;4018;4100;4505;4996;4305;4312;26812;%(DisableSpecificWarnings)</DisableSpecificWarnings>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+      <RuntimeLibrary>MultiThreadedDebugDLL</RuntimeLibrary>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <PrecompiledHeaderFile>pch.hpp</PrecompiledHeaderFile>
+      <ForcedIncludeFiles>pch.hpp</ForcedIncludeFiles>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <AdditionalDependencies>SampleDLL.lib;dwmapi.lib;d3d11.lib;d3dx11.lib;ntdll.lib;winhttp.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <UACExecutionLevel>HighestAvailable</UACExecutionLevel>
+      <IncrementalLinkDatabaseFile>$(IntDir)$(TargetName).ilk</IncrementalLinkDatabaseFile>
+      <AdditionalOptions>/NODEFAULTLIB:atls.lib /FORCE:MULTIPLE /IGNORE:4006 /IGNORE:4099 %(AdditionalOptions)</AdditionalOptions>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <WarningLevel>TurnOffAllWarnings</WarningLevel>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>NDEBUG;_WINDOWS;_CRT_SECURE_NO_WARNINGS;WIN32_LEAN_AND_MEAN;IMGUI_DEFINE_MATH_OPERATORS;_ATL_DISABLE_NO_VTABLE;OS_WIN10;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <LanguageStandard>stdcpp17</LanguageStandard>
+      <DisableSpecificWarnings>4005;4244;4267;4018;4100;4505;4996;4305;4312;26812;%(DisableSpecificWarnings)</DisableSpecificWarnings>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+      <Optimization>MaxSpeed</Optimization>
+      <FavorSizeOrSpeed>Speed</FavorSizeOrSpeed>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <StringPooling>true</StringPooling>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <PrecompiledHeaderFile>pch.hpp</PrecompiledHeaderFile>
+      <ForcedIncludeFiles>pch.hpp</ForcedIncludeFiles>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <OptimizeReferences>true</OptimizeReferences>
+      <GenerateDebugInformation>false</GenerateDebugInformation>
+      <AdditionalDependencies>SampleDLL.lib;library_x64.lib;dwmapi.lib;d3d11.lib;d3dx11.lib;ntdll.lib;winhttp.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <UACExecutionLevel>RequireAdministrator</UACExecutionLevel>
+      <AdditionalOptions>/NODEFAULTLIB:atls.lib /FORCE:MULTIPLE /IGNORE:4006 /IGNORE:4099 /IGNORE:4075 %(AdditionalOptions)</AdditionalOptions>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Windows 11|x64'">
+    <ClCompile>
+      <WarningLevel>TurnOffAllWarnings</WarningLevel>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>NDEBUG;_WINDOWS;_CRT_SECURE_NO_WARNINGS;WIN32_LEAN_AND_MEAN;IMGUI_DEFINE_MATH_OPERATORS;_ATL_DISABLE_NO_VTABLE;OS_WIN11;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <LanguageStandard>stdcpp17</LanguageStandard>
+      <DisableSpecificWarnings>4005;4244;4267;4018;4100;4505;4996;4305;4312;26812;%(DisableSpecificWarnings)</DisableSpecificWarnings>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+      <Optimization>MaxSpeed</Optimization>
+      <FavorSizeOrSpeed>Speed</FavorSizeOrSpeed>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <StringPooling>true</StringPooling>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <PrecompiledHeaderFile>pch.hpp</PrecompiledHeaderFile>
+      <ForcedIncludeFiles>pch.hpp</ForcedIncludeFiles>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <OptimizeReferences>true</OptimizeReferences>
+      <GenerateDebugInformation>false</GenerateDebugInformation>
+      <AdditionalDependencies>SampleDLL.lib;library_x64.lib;dwmapi.lib;d3d11.lib;d3dx11.lib;ntdll.lib;winhttp.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <UACExecutionLevel>RequireAdministrator</UACExecutionLevel>
+      <AdditionalOptions>/NODEFAULTLIB:atls.lib /FORCE:MULTIPLE /IGNORE:4006 /IGNORE:4099 /IGNORE:4075 %(AdditionalOptions)</AdditionalOptions>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ClCompile Include="src\Core\pch.cpp">
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Create</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Create</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Windows 11|x64'">Create</PrecompiledHeader>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+      </ForcedIncludeFiles>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+      </ForcedIncludeFiles>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='Windows 11|x64'">
+      </ForcedIncludeFiles>
+    </ClCompile>
+    <ClCompile Include="src\Cheat\Cheat.cpp" />
+    <ClCompile Include="src\Cheat\Config\ConfigSystem.cpp" />
+    <ClCompile Include="src\Cheat\Features\LegitBot\AimBot.cpp" />
+    <ClCompile Include="src\Cheat\Features\LegitBot\MagicBullet.cpp" />
+    <ClCompile Include="src\Cheat\Features\LegitBot\SilentAim.cpp" />
+    <ClCompile Include="src\Cheat\Features\LegitBot\TriggerBot.cpp" />
+    <ClCompile Include="src\Cheat\Features\Misc\Exploits.cpp" />
+    <ClCompile Include="src\Cheat\Features\Visuals\PlayerESP.cpp" />
+    <ClCompile Include="src\Cheat\Features\Visuals\Radar.cpp" />
+    <ClCompile Include="src\Cheat\Features\Visuals\VehicleESP.cpp" />
+    <ClCompile Include="src\Cheat\Features\Visuals\PlayerInteractionWheel.cpp" />
+    <ClCompile Include="src\Cheat\SDK\ClassesNetwork.hpp" />
+    <ClCompile Include="src\Cheat\SDK\Fivem.cpp" />
+    <ClCompile Include="src\Cheat\SDK\Offsets.cpp" />
+    <ClCompile Include="src\Cheat\Shellcode\Shellcode.cpp" />
+    <ClCompile Include="src\Core\TwoMenuExternal.cpp" />
+    <ClCompile Include="external\Dependencies\ImGui\imgui.cpp" />
+    <ClCompile Include="external\Dependencies\ImGui\imgui_demo.cpp" />
+    <ClCompile Include="external\Dependencies\ImGui\imgui_draw.cpp" />
+    <ClCompile Include="external\Dependencies\ImGui\imgui_freetype.cpp" />
+    <ClCompile Include="external\Dependencies\ImGui\imgui_impl_dx11.cpp" />
+    <ClCompile Include="external\Dependencies\ImGui\imgui_impl_win32.cpp" />
+    <ClCompile Include="external\Dependencies\ImGui\imgui_tables.cpp" />
+    <ClCompile Include="external\Dependencies\ImGui\imgui_widgets.cpp" />
+    <ClCompile Include="src\Framework\Localization.cpp" />
+    <ClCompile Include="src\Framework\Render\Assets.cpp" />
+    <ClCompile Include="src\Framework\Render\Interface.cpp" />
+    <ClCompile Include="src\Framework\Render\Overlay.cpp" />
+    <ClCompile Include="src\Framework\Utilities\Memory.cpp" />
+    <ClCompile Include="src\Framework\Utilities\Misc.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="src\Cheat\Cheat.hpp" />
+    <ClInclude Include="src\Cheat\Config\ConfigSystem.hpp" />
+    <ClInclude Include="src\Cheat\Features\LegitBot\AimBot.hpp" />
+    <ClInclude Include="src\Cheat\Features\LegitBot\MagicBullet.hpp" />
+    <ClInclude Include="src\Cheat\Features\LegitBot\SilentAim.hpp" />
+    <ClInclude Include="src\Cheat\Features\LegitBot\TriggerBot.hpp" />
+    <ClInclude Include="src\Cheat\Features\Misc\Exploits.hpp" />
+    <ClInclude Include="src\Cheat\Features\Misc\GiveWeapon.hpp" />
+    <ClInclude Include="src\Cheat\Features\Misc\ResourceList.hpp" />
+    <ClInclude Include="src\Cheat\Features\Visuals\PlayerESP.hpp" />
+    <ClInclude Include="src\Cheat\Features\Visuals\Radar.hpp" />
+    <ClInclude Include="src\Cheat\Features\Visuals\VehicleESP.hpp" />
+    <ClInclude Include="src\Cheat\Features\Visuals\PlayerInteractionWheel.hpp" />
+    <ClInclude Include="src\Cheat\SDK\Classes.hpp" />
+    <ClInclude Include="src\Cheat\SDK\Fivem.hpp" />
+    <ClInclude Include="src\Cheat\SDK\GTADefines.hpp" />
+    <ClInclude Include="src\Cheat\SDK\Offsets.hpp" />
+    <ClInclude Include="src\Cheat\Config\Options.hpp" />
+    <ClInclude Include="src\Cheat\Shellcode\Shellcode.hpp" />
+    <ClInclude Include="external\Dependencies\Auth\auth.hpp" />
+    <ClInclude Include="external\Dependencies\ImGui\imconfig.h" />
+    <ClInclude Include="external\Dependencies\ImGui\imgui.h" />
+    <ClInclude Include="external\Dependencies\ImGui\imgui_freetype.h" />
+    <ClInclude Include="external\Dependencies\ImGui\imgui_impl_dx11.h" />
+    <ClInclude Include="external\Dependencies\ImGui\imgui_impl_win32.h" />
+    <ClInclude Include="external\Dependencies\ImGui\imgui_internal.h" />
+    <ClInclude Include="external\Dependencies\ImGui\imstb_rectpack.h" />
+    <ClInclude Include="external\Dependencies\ImGui\imstb_textedit.h" />
+    <ClInclude Include="external\Dependencies\ImGui\imstb_truetype.h" />
+    <ClInclude Include="external\Dependencies\Auth\Login.hpp" />
+    <ClInclude Include="external\Dependencies\Auth\LoginUI.hpp" />
+    <ClInclude Include="external\Dependencies\Auth\NlohmannJson.hpp" />
+    <ClInclude Include="external\Dependencies\Auth\skStr.h" />
+    <ClInclude Include="external\Dependencies\Auth\utils.hpp" />
+    <ClInclude Include="src\Framework\Framework.hpp" />
+    <ClInclude Include="src\Framework\Localization.hpp" />
+    <ClInclude Include="src\Framework\Math\Matrix4x4.hpp" />
+    <ClInclude Include="src\Framework\Math\Vectors\Vector2D.hpp" />
+    <ClInclude Include="src\Framework\Math\Vectors\Vector3D.hpp" />
+    <ClInclude Include="src\Framework\Math\Vectors\Vector4D.hpp" />
+    <ClInclude Include="src\Framework\Render\Assets.hpp" />
+    <ClInclude Include="src\Framework\Render\Interface.hpp" />
+    <ClInclude Include="src\Framework\Render\Overlay.hpp" />
+    <ClInclude Include="src\Framework\Security\LazyImporter.hpp" />
+    <ClInclude Include="src\Framework\Security\XorStr.hpp" />
+    <ClInclude Include="src\Framework\Utilities\Memory.hpp" />
+    <ClInclude Include="src\Framework\Utilities\Misc.hpp" />
+    <ClInclude Include="src\Framework\Security\VMProtect\VMProtectSDK.h" />
+    <ClInclude Include="src\Core\pch.hpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <Library Include="external\Dependencies\Freetype\win64\freetype.lib" />
+    <Library Include="external\Dependencies\Libs\VMProtectSDK64.lib" />
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>
