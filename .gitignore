@@ -1,68 +1,39 @@
-# Prerequisites
-*.d
-
-# Compiled Object files
-*.slo
-*.lo
-*.o
-*.obj
-
-# Precompiled Headers
-*.gch
-*.pch
-
-# Linker files
-*.ilk
-
-# Debugger Files
-*.pdb
-
-# Compiled Dynamic libraries
-*.so
-*.dylib
-*.dll
-*.so.*
-
-# Fortran module files
-*.mod
-*.smod
-
-# Compiled Static libraries
-*.lai
-*.la
-*.a
-*.lib
-
-# Executables
-*.exe
-*.out
-*.app
-
-# Build directories
-[Bb]uild/
-[Bb]uild-*/
-cmake-build-*/
-
-# CMake generated files
-CMakeFiles/
-CMakeCache.txt
-cmake_install.cmake
-Makefile
-install_manifest.txt
-compile_commands.json
-
-# Temporary files
-*.tmp
+# Visual Studio
+.vs/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+*.user
+*.suo
+*.db
+*.ipch
+*.vsp
+*.vspx
+*.sap
 *.log
-*.bak
-*.swp
+*.tlog
+*.recipe
+*.obj
+*.pch
+*.idb
+*.pdb
+*.vsidx
+*.bin
+*.backup.json
 
-# vcpkg
-vcpkg_installed/
+# Build results
+[Bb]in/
+[Oo]bj/
+build/
+Intermediate/
+*.exe
+*.vmp
 
-# debug information files
-*.dwo
-
-# test output & cache
-Testing/
-.cache/
+# Security/Sensível (Opcional, mas recomendado)
+*.key
+*.pem
+*.pfx
+*.cert
+config.json
+auth.json
